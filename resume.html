@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Resume - Julia Rose</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+            line-height: 1.6;
+
+            /* Center the main resume content */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background: #1f2a44;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            width: 100%;
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        header nav ul li img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        header nav a:hover {
+            color: #ffbc3f;
+        }
+
+        main {
+            max-width: 900px;
+            width: 100%;
+            margin: 30px auto;
+            padding: 0 15px 40px;
+        }
+
+        section {
+            background: white;
+            padding: 20px 18px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        section h2 {
+            margin-bottom: 12px;
+            color: #1f2a44;
+            border-bottom: 2px solid #ffbc3f;
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+
+        #home p {
+            margin: 4px 0;
+        }
+
+        #home p strong {
+            display: inline-block;
+            width: 150px;
+        }
+
+        #education table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        #education th,
+        #education td {
+            border: 1px solid #ccc;
+            padding: 12px 10px;
+            text-align: left;
+        }
+
+        #education th {
+            background: #1f2a44;
+            color: white;
+        }
+
+        #skills ul {
+            list-style: square;
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        #skills li {
+            margin-bottom: 5px;
+        }
+
+        #contact p {
+            margin: 4px 0;
+        }
+
+        #contact a {
+            color: #1f2a44;
+            text-decoration: none;
+        }
+
+        #contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 10px;
+            background: #1f2a44;
+            color: white;
+            width: 100%;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            header nav ul {
+                margin-top: 8px;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+            }
+
+            #home p strong {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+        <div style="text-align:center; width:100%;">
+        <h1 style="margin-bottom:5px;">My Resume</h1>
+        <div>Julia Rose</div>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">My Skills</a></li>
+        </ul>
+    </nav>
+</header>
+<header style="text-align:center; width:100%;">
+    <h1>Julia Rose</h1>
+    <!-- <div>Julia Rose</div> -->
+
+    <br>
+
+    <img src="profile.jpg" 
+         alt="Profile photo"
+         width="150" height="160"
+         style="border-radius:50%; object-fit:cover;">
+
+    <br><br>
+
+    <nav>
+        <ul style="list-style:none; display:flex; justify-content:center; gap:25px; padding:0;">
+            <li><a href="#home" style="color:white; text-decoration:none;">Home</a></li>
+            <li><a href="#contact" style="color:white; text-decoration:none;">Contact Me</a></li>
+            <li><a href="#education" style="color:white; text-decoration:none;">Education</a></li>
+            <li><a href="#skills" style="color:white; text-decoration:none;">My Skills</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+    <main>
+        <section id="home">
+            <h2>Personal Details</h2>
+            <p><strong>Name:</strong> Julia Rose</p>
+            <p><strong>Father's Name:</strong> Jose kk</p>
+            <p><strong>Mother's Name:</strong> Lucy Jose</p>
+            <p><strong>Date of Birth:</strong> 8-April-2006</p>
+            <p><strong>Email:</strong> <a href="mailto:juliarose13273@gmail.com">juliarose13273@gmail.com</a></p>
+            <p><strong>Phone:</strong> 9876543210</p>
+            <p><strong>Address:</strong> Kappani (H) Pallikunnunu, Varandharappilly PO, 680303</p>
+            <p><strong>Nationality:</strong> Indian</p>
+            <p><strong>Languages Known:</strong> English, Tamil, Malayalam, Hindi</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor of Computer Applications</td>
+                        <td>St. Mary's College (Autonomous), Thrissur</td>
+                        <td>2024–2028</td>
+                    </tr>
+                    <tr>
+                        <td>School</td>
+                        <td>Chemmanur Joseph Memorial Higher Secondary School</td>
+                        <td>2024</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python, Java</li>
+                <li>Communication Skills</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p><strong>Email:</strong> <a href="mailto:juliarose13273@gmail.com">juliarose13273@gmail.com</a></p>
+            <p><strong>LinkedIn:</strong> ibhghj</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/juliarose-edu" target="_blank">juliarose-edu</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Julia Rose</p>
+    </footer>
+</body>
+</html>
